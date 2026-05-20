@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная витрина приложений | Поиск и фильтр</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <div class="container">
+        <!-- Шапка -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <span>Mini<span>Store</span></span>
+            </div>
+            <div class="stats">
+                <span id="countDisplay">📱 15 приложений</span>
+            </div>
+        </header>
+
+        <!-- Hero секция -->
+        <section class="hero">
+            <h1>Интерактивная <span class="gradient">витрина</span></h1>
+            <p>Вводи текст → фильтруй по категориям → моментальный результат</p>
+        </section>
+
+        <!-- Панель управления -->
+        <section class="controls">
+            <!-- Поиск -->
+            <div class="searchBox">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Поиск приложений..." class="searchInput">
+                <button id="clearSearchBtn" class="clearBtn" style="display: none;"><i class="fas fa-times"></i></button>
+            </div>
+
+            <!-- Кнопки фильтрации -->
+            <div class="filterButtons" id="filterButtons"></div>
+
+            <!-- Кнопка сброса -->
+            <button id="resetBtn" class="resetBtn" style="display: none;">
+                <i class="fas fa-undo-alt"></i> Сбросить всё
+            </button>
+        </section>
+
+        <!-- Результаты -->
+        <section class="results">
+            <div class="filterInfo" id="filterInfo"></div>
+            <div class="appsGrid" id="appsGrid"></div>
+            <div class="emptyState" id="emptyState" style="display: none;">
+                <div class="emptyIcon">🔍❌</div>
+                <h3>Ничего не найдено</h3>
+                <p>Попробуйте изменить поисковый запрос или категорию</p>
+                <button id="emptyResetBtn" class="emptyBtn">Показать все приложения</button>
+            </div>
+        </section>
+
+     
+
+<script src="script.js"></script>
+</body>
+</html>
